@@ -122,7 +122,9 @@ def parse_args():
     )
     parser.add_argument("--eval-every", type=int, default=25_000)
     parser.add_argument('--skip-initial-eval', action='store_true')
-    parser.add_argument('--checkpoint-policy', choices=('best', 'final', 'none'), default='best')
+    parser.add_argument('--checkpoint-policy',
+                        choices=('best', 'final', 'best_and_final', 'none'),
+                        default='best')
     parser.add_argument('--eval-max-steps', type=int, default=0,
                         help='Use the benchmark task horizon when zero.')
     parser.add_argument("--eval-episodes", type=int, default=PI05_EVAL_EPISODES)
@@ -506,8 +508,22 @@ def train(args, wandb_run=None):
     demo_dataset = None
 
     manager = None
-    if args.checkpoint_policy == 'best':
-        manager = create_best_checkpoint_manager(args.output_dir / 'checkpoints', score_key=score_key)
+    final_manager = None
+    if args.checkpoint_policy in ('best', 'best_and_final'):
+        best_dir = (args.output_dir / 'checkpoints' / 'best'
+                    if args.checkpoint_policy == 'best_and_final'
+                    else args.output_dir / 'checkpoints')
+        manager = create_best_checkpoint_manager(
+            best_dir, score_key=score_key,
+            prefer_earlier_ties=(args.checkpoint_policy == 'best_and_final'),
+        )
+    if args.checkpoint_policy == 'best_and_final':
+        final_manager = ocp.CheckpointManager(
+            args.output_dir / 'checkpoints' / 'final',
+            item_handlers={'agent': ocp.PyTreeCheckpointHandler(),
+                           'params': ocp.PyTreeCheckpointHandler()},
+            options=ocp.CheckpointManagerOptions(max_to_keep=1, create=True),
+        )
     elif args.checkpoint_policy == 'final':
         manager = ocp.CheckpointManager(
             args.output_dir / 'checkpoints',
@@ -607,7 +623,7 @@ def train(args, wandb_run=None):
             score = float(result[score_key])
             # Keep the first checkpoint attaining the best score.  Do not
             # replace it with a later evaluation that merely ties it.
-            if args.checkpoint_policy == 'best' and score <= best_eval_score:
+            if args.checkpoint_policy in ('best', 'best_and_final') and score <= best_eval_score:
                 return
             save_checkpoint(
                 manager, learner, step,
@@ -619,6 +635,19 @@ def train(args, wandb_run=None):
                 if wandb_run is not None:
                     wandb_run.summary[score_key.replace('eval/', 'best_eval/', 1)] = best_eval_score
                     wandb_run.summary["best_eval/step"] = best_eval_step
+
+        def save_final_evaluation(step, result):
+            if final_manager is None or step != args.num_sft_steps:
+                return
+            if score_key not in result:
+                return
+            save_checkpoint(
+                final_manager, learner, step,
+                metrics=evaluation_checkpoint_metrics(
+                    float(result[score_key]), step, score_key=score_key,
+                ),
+            )
+            final_manager.wait_until_finished()
 
         if latest is None and not args.skip_initial_eval:
             initial_eval = evaluate_and_save(0)
@@ -669,6 +698,7 @@ def train(args, wandb_run=None):
                     evaluation = evaluate_and_save(step)
                     metrics.update(evaluation)
                     save_best_evaluation(step, evaluation)
+                    save_final_evaluation(step, evaluation)
                 log.write(json.dumps({"step": step, **metrics}) + "\n")
                 log.flush()
                 if (wandb_run is not None
@@ -687,6 +717,8 @@ def train(args, wandb_run=None):
         dataset.close()
         if demo_dataset is not None:
             demo_dataset.close()
+        if final_manager is not None:
+            final_manager.close()
 
 
 def main():

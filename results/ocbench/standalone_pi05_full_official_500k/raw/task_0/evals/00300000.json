@@ -1,0 +1,510 @@
+{
+  "step": 300000,
+  "eval/success_rate": 0.18,
+  "eval/mean_steps": 180.64,
+  "trials": [
+    {
+      "episode": 0,
+      "initial_state_index": 0,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.2337285523800454,
+      "cube_min_goal_distance_m": 0.2331472455375972,
+      "cube_max_lift_m": 0.03926748229430202,
+      "cube_max_displacement_m": 0.07795886913630153
+    },
+    {
+      "episode": 1,
+      "initial_state_index": 1,
+      "success": true,
+      "steps": 139,
+      "cube_initial_goal_distance_m": 0.25572161671318067,
+      "cube_min_goal_distance_m": 0.018060800709067803,
+      "cube_max_lift_m": 0.2408262036700781,
+      "cube_max_displacement_m": 0.3173193413038052
+    },
+    {
+      "episode": 2,
+      "initial_state_index": 2,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.23547958199834854,
+      "cube_min_goal_distance_m": 0.17889896528860988,
+      "cube_max_lift_m": 0.053345846884650605,
+      "cube_max_displacement_m": 0.060882557257385055
+    },
+    {
+      "episode": 3,
+      "initial_state_index": 3,
+      "success": true,
+      "steps": 32,
+      "cube_initial_goal_distance_m": 0.06614731816923461,
+      "cube_min_goal_distance_m": 0.019256356106755464,
+      "cube_max_lift_m": 0.15040678004635896,
+      "cube_max_displacement_m": 0.15479720736654956
+    },
+    {
+      "episode": 4,
+      "initial_state_index": 4,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.41040260422920943,
+      "cube_min_goal_distance_m": 0.41040260422920943,
+      "cube_max_lift_m": 0.00425981412302804,
+      "cube_max_displacement_m": 0.0383559746533873
+    },
+    {
+      "episode": 5,
+      "initial_state_index": 5,
+      "success": true,
+      "steps": 53,
+      "cube_initial_goal_distance_m": 0.04490925747507772,
+      "cube_min_goal_distance_m": 0.03663762987056568,
+      "cube_max_lift_m": 0.005116807482582975,
+      "cube_max_displacement_m": 0.014774038095922107
+    },
+    {
+      "episode": 6,
+      "initial_state_index": 6,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.3209331398554508,
+      "cube_min_goal_distance_m": 0.32003325438160085,
+      "cube_max_lift_m": 0.003326457533146504,
+      "cube_max_displacement_m": 0.03824003879035628
+    },
+    {
+      "episode": 7,
+      "initial_state_index": 7,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.19132580540064484,
+      "cube_min_goal_distance_m": 0.17351272694064648,
+      "cube_max_lift_m": 0.016085668744397062,
+      "cube_max_displacement_m": 0.06500826830485464
+    },
+    {
+      "episode": 8,
+      "initial_state_index": 8,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.4177312107238838,
+      "cube_min_goal_distance_m": 0.4049456415578446,
+      "cube_max_lift_m": 0.002866746753037948,
+      "cube_max_displacement_m": 0.01781654823407579
+    },
+    {
+      "episode": 9,
+      "initial_state_index": 9,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.25843272540781353,
+      "cube_min_goal_distance_m": 0.2218407164989176,
+      "cube_max_lift_m": 0.00528645179327486,
+      "cube_max_displacement_m": 0.06227953656984799
+    },
+    {
+      "episode": 10,
+      "initial_state_index": 10,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.16442083855238682,
+      "cube_min_goal_distance_m": 0.09859298655796175,
+      "cube_max_lift_m": 0.014968157206754547,
+      "cube_max_displacement_m": 0.06949554536798577
+    },
+    {
+      "episode": 11,
+      "initial_state_index": 11,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.07426184677041113,
+      "cube_min_goal_distance_m": 0.07250356582966172,
+      "cube_max_lift_m": 0.004035921700831301,
+      "cube_max_displacement_m": 0.013278132455731072
+    },
+    {
+      "episode": 12,
+      "initial_state_index": 12,
+      "success": true,
+      "steps": 75,
+      "cube_initial_goal_distance_m": 0.0458170834764915,
+      "cube_min_goal_distance_m": 0.037832418199638736,
+      "cube_max_lift_m": 0.0031005400136513567,
+      "cube_max_displacement_m": 0.010771353969340279
+    },
+    {
+      "episode": 13,
+      "initial_state_index": 13,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.48260040813261973,
+      "cube_min_goal_distance_m": 0.07274673342980138,
+      "cube_max_lift_m": 0.30873582945705036,
+      "cube_max_displacement_m": 0.4737438513055252
+    },
+    {
+      "episode": 14,
+      "initial_state_index": 14,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.25203983315180956,
+      "cube_min_goal_distance_m": 0.24886099283615268,
+      "cube_max_lift_m": 0.0014240810549935104,
+      "cube_max_displacement_m": 0.12041971814659354
+    },
+    {
+      "episode": 15,
+      "initial_state_index": 15,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.3505666067166659,
+      "cube_min_goal_distance_m": 0.3487131105402745,
+      "cube_max_lift_m": 0.021726442758488035,
+      "cube_max_displacement_m": 0.023082330030853544
+    },
+    {
+      "episode": 16,
+      "initial_state_index": 16,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.3599672998949349,
+      "cube_min_goal_distance_m": 0.35165122322670944,
+      "cube_max_lift_m": 0.004945957849099666,
+      "cube_max_displacement_m": 0.019792539886613024
+    },
+    {
+      "episode": 17,
+      "initial_state_index": 17,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.18026974334907317,
+      "cube_min_goal_distance_m": 0.16012032923357414,
+      "cube_max_lift_m": 0.02909325340547963,
+      "cube_max_displacement_m": 0.09802946071421595
+    },
+    {
+      "episode": 18,
+      "initial_state_index": 18,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.5250953473225811,
+      "cube_min_goal_distance_m": 0.524443974185492,
+      "cube_max_lift_m": 0.0018720241105250335,
+      "cube_max_displacement_m": 0.012078379271265354
+    },
+    {
+      "episode": 19,
+      "initial_state_index": 19,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.16385693519900904,
+      "cube_min_goal_distance_m": 0.15521144189135133,
+      "cube_max_lift_m": 0.005738835934208479,
+      "cube_max_displacement_m": 0.035790143841119317
+    },
+    {
+      "episode": 20,
+      "initial_state_index": 20,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.2533542536795216,
+      "cube_min_goal_distance_m": 0.2533542536795216,
+      "cube_max_lift_m": 0.004370316301917865,
+      "cube_max_displacement_m": 0.046171263422663575
+    },
+    {
+      "episode": 21,
+      "initial_state_index": 21,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.4078408326773511,
+      "cube_min_goal_distance_m": 0.4078408326773511,
+      "cube_max_lift_m": 0.0,
+      "cube_max_displacement_m": 4.010043900935789e-05
+    },
+    {
+      "episode": 22,
+      "initial_state_index": 22,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.24535257838539276,
+      "cube_min_goal_distance_m": 0.23003937183788556,
+      "cube_max_lift_m": 0.002091042414364773,
+      "cube_max_displacement_m": 0.01619451330101397
+    },
+    {
+      "episode": 23,
+      "initial_state_index": 23,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.36446201204776724,
+      "cube_min_goal_distance_m": 0.3590879901062237,
+      "cube_max_lift_m": 0.0025875317488888924,
+      "cube_max_displacement_m": 0.020699949805818137
+    },
+    {
+      "episode": 24,
+      "initial_state_index": 24,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.3454590397127022,
+      "cube_min_goal_distance_m": 0.32011566822083193,
+      "cube_max_lift_m": 0.011404828187498314,
+      "cube_max_displacement_m": 0.031106240217049153
+    },
+    {
+      "episode": 25,
+      "initial_state_index": 25,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.5332665212969495,
+      "cube_min_goal_distance_m": 0.5332665212969495,
+      "cube_max_lift_m": 0.0033865950537545694,
+      "cube_max_displacement_m": 0.00922645075510821
+    },
+    {
+      "episode": 26,
+      "initial_state_index": 26,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.11415985890083089,
+      "cube_min_goal_distance_m": 0.1040535606318778,
+      "cube_max_lift_m": 0.0024589261142159216,
+      "cube_max_displacement_m": 0.011356847081936483
+    },
+    {
+      "episode": 27,
+      "initial_state_index": 27,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.4749292903186924,
+      "cube_min_goal_distance_m": 0.4749292903186924,
+      "cube_max_lift_m": 0.0064312345836172735,
+      "cube_max_displacement_m": 0.028073187480338227
+    },
+    {
+      "episode": 28,
+      "initial_state_index": 28,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.22088812970131616,
+      "cube_min_goal_distance_m": 0.22088812970131616,
+      "cube_max_lift_m": 0.0,
+      "cube_max_displacement_m": 4.01004390093579e-05
+    },
+    {
+      "episode": 29,
+      "initial_state_index": 29,
+      "success": true,
+      "steps": 63,
+      "cube_initial_goal_distance_m": 0.4002628229765232,
+      "cube_min_goal_distance_m": 0.025183448981411116,
+      "cube_max_lift_m": 0.21108590787833129,
+      "cube_max_displacement_m": 0.38936272959731943
+    },
+    {
+      "episode": 30,
+      "initial_state_index": 30,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.3133942650044461,
+      "cube_min_goal_distance_m": 0.3130340155339196,
+      "cube_max_lift_m": 0.003844027250845282,
+      "cube_max_displacement_m": 0.08431933034863724
+    },
+    {
+      "episode": 31,
+      "initial_state_index": 31,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.16367962654622925,
+      "cube_min_goal_distance_m": 0.15699155051922423,
+      "cube_max_lift_m": 0.0015183872378942143,
+      "cube_max_displacement_m": 0.021025495820111807
+    },
+    {
+      "episode": 32,
+      "initial_state_index": 32,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.2403166810003736,
+      "cube_min_goal_distance_m": 0.2403166810003736,
+      "cube_max_lift_m": 0.010605707399506482,
+      "cube_max_displacement_m": 0.040081577768238896
+    },
+    {
+      "episode": 33,
+      "initial_state_index": 33,
+      "success": true,
+      "steps": 61,
+      "cube_initial_goal_distance_m": 0.2719621064057799,
+      "cube_min_goal_distance_m": 0.030548242870095353,
+      "cube_max_lift_m": 0.25174064122538076,
+      "cube_max_displacement_m": 0.3405134613857941
+    },
+    {
+      "episode": 34,
+      "initial_state_index": 34,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.40311950380789663,
+      "cube_min_goal_distance_m": 0.40311950380789663,
+      "cube_max_lift_m": 0.0,
+      "cube_max_displacement_m": 4.010043900935789e-05
+    },
+    {
+      "episode": 35,
+      "initial_state_index": 35,
+      "success": true,
+      "steps": 167,
+      "cube_initial_goal_distance_m": 0.18159643100667847,
+      "cube_min_goal_distance_m": 0.02103886344715044,
+      "cube_max_lift_m": 0.3117871734332984,
+      "cube_max_displacement_m": 0.3201237881990092
+    },
+    {
+      "episode": 36,
+      "initial_state_index": 36,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.30355719448804963,
+      "cube_min_goal_distance_m": 0.29901529005676875,
+      "cube_max_lift_m": 0.0026609860018805206,
+      "cube_max_displacement_m": 0.05738552062054066
+    },
+    {
+      "episode": 37,
+      "initial_state_index": 37,
+      "success": true,
+      "steps": 196,
+      "cube_initial_goal_distance_m": 0.4773124904181565,
+      "cube_min_goal_distance_m": 0.037900286135506216,
+      "cube_max_lift_m": 0.22260343117877526,
+      "cube_max_displacement_m": 0.5504879983627511
+    },
+    {
+      "episode": 38,
+      "initial_state_index": 38,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.5705477946165031,
+      "cube_min_goal_distance_m": 0.5701559718998171,
+      "cube_max_lift_m": 0.0008034768454445139,
+      "cube_max_displacement_m": 0.0028359251982403343
+    },
+    {
+      "episode": 39,
+      "initial_state_index": 39,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.19819292715709383,
+      "cube_min_goal_distance_m": 0.19450978368699667,
+      "cube_max_lift_m": 0.009029656060377408,
+      "cube_max_displacement_m": 0.014678529193880657
+    },
+    {
+      "episode": 40,
+      "initial_state_index": 40,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.4549970540464089,
+      "cube_min_goal_distance_m": 0.4549970540464089,
+      "cube_max_lift_m": 0.001598424360525194,
+      "cube_max_displacement_m": 0.010607760304986901
+    },
+    {
+      "episode": 41,
+      "initial_state_index": 41,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.40399085331079276,
+      "cube_min_goal_distance_m": 0.4024445524070993,
+      "cube_max_lift_m": 0.002587660447372679,
+      "cube_max_displacement_m": 0.016011443609069118
+    },
+    {
+      "episode": 42,
+      "initial_state_index": 42,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.47134901326735845,
+      "cube_min_goal_distance_m": 0.4707154347647005,
+      "cube_max_lift_m": 0.0004780898657845284,
+      "cube_max_displacement_m": 0.02350564494456079
+    },
+    {
+      "episode": 43,
+      "initial_state_index": 43,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.2917947549781734,
+      "cube_min_goal_distance_m": 0.26472582965749997,
+      "cube_max_lift_m": 0.010492314971280808,
+      "cube_max_displacement_m": 0.034546565213297104
+    },
+    {
+      "episode": 44,
+      "initial_state_index": 44,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.33272180519500294,
+      "cube_min_goal_distance_m": 0.33180078210044145,
+      "cube_max_lift_m": 0.0,
+      "cube_max_displacement_m": 0.0035105383843270243
+    },
+    {
+      "episode": 45,
+      "initial_state_index": 45,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.17401270619012355,
+      "cube_min_goal_distance_m": 0.17020007521578184,
+      "cube_max_lift_m": 0.002428849603874378,
+      "cube_max_displacement_m": 0.009475268546993671
+    },
+    {
+      "episode": 46,
+      "initial_state_index": 46,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.4521222967369504,
+      "cube_min_goal_distance_m": 0.4422460345435932,
+      "cube_max_lift_m": 0.0041347857119802475,
+      "cube_max_displacement_m": 0.011981999660271282
+    },
+    {
+      "episode": 47,
+      "initial_state_index": 47,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.5513548272126245,
+      "cube_min_goal_distance_m": 0.5511899891479405,
+      "cube_max_lift_m": 0.0007088611722439811,
+      "cube_max_displacement_m": 0.0037060747238480685
+    },
+    {
+      "episode": 48,
+      "initial_state_index": 48,
+      "success": false,
+      "steps": 200,
+      "cube_initial_goal_distance_m": 0.24669409944961546,
+      "cube_min_goal_distance_m": 0.24669409944961546,
+      "cube_max_lift_m": 0.003325731222134143,
+      "cube_max_displacement_m": 0.04306754438794163
+    },
+    {
+      "episode": 49,
+      "initial_state_index": 49,
+      "success": true,
+      "steps": 46,
+      "cube_initial_goal_distance_m": 0.11519105960914629,
+      "cube_min_goal_distance_m": 0.030034300636485618,
+      "cube_max_lift_m": 0.18834987908471396,
+      "cube_max_displacement_m": 0.21813277847553053
+    }
+  ],
+  "eval/mean_cube_min_goal_distance_m": 0.2529570025086162,
+  "eval/mean_cube_max_lift_m": 0.04377887536343682,
+  "eval/mean_cube_max_displacement_m": 0.08164445125656067
+}

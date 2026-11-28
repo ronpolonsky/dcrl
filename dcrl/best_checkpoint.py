@@ -12,8 +12,9 @@ def evaluation_checkpoint_metrics(score: float, step: int, *,
 
 
 def create_best_checkpoint_manager(directory: Path | str, *, item_handlers: dict | None = None,
-                                   score_key: str = "eval/success_rate"):
-    """Keep one highest-scoring checkpoint; later steps win exact score ties."""
+                                   score_key: str = "eval/success_rate",
+                                   prefer_earlier_ties: bool = False):
+    """Keep one highest-scoring checkpoint, with configurable tie handling."""
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
     if item_handlers is None:
@@ -26,9 +27,15 @@ def create_best_checkpoint_manager(directory: Path | str, *, item_handlers: dict
         item_handlers=item_handlers,
         options=ocp.CheckpointManagerOptions(
             max_to_keep=1,
-            best_fn=lambda metrics: (
-                float(metrics[score_key])
-                + int(metrics["global_step"]) * 1e-12
+            best_fn=(
+                (lambda metrics: (
+                    float(metrics[score_key])
+                    - int(metrics["global_step"]) * 1e-12
+                )) if prefer_earlier_ties else
+                (lambda metrics: (
+                    float(metrics[score_key])
+                    + int(metrics["global_step"]) * 1e-12
+                ))
             ),
             best_mode="max",
             keep_checkpoints_without_metrics=False,
